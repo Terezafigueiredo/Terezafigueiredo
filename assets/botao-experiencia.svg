@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 175 44" width="175" height="44" role="img" aria-label="Experiência">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#300427"/><stop offset="1" stop-color="#4A0D45"/></linearGradient>
+<linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#FCCD95"/><stop offset="1" stop-color="#ED66AF"/></linearGradient></defs>
+<rect x="1" y="1" width="173" height="42" rx="21" fill="url(#g)" stroke="url(#b)" stroke-width="1.4"/>
+<g transform="translate(24 22)" fill="none" stroke="#FAB65B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-8" y="-5" width="16" height="12" rx="2"/><path d="M-3 -5 v-3 h6 v3"/></g>
+<text x="44" y="28" font-family="'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#FBF5EE">Experiência</text>
+</svg>

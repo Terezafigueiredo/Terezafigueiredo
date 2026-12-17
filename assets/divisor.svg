@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 28" width="900" height="28" role="img" aria-label="divisor">
+<style>.tw{animation:tw 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes tw{0%,100%{opacity:.45;transform:scale(.75)}50%{opacity:1;transform:scale(1.1)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="l" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="860" y2="0"><stop offset="0" stop-color="#C2397F" stop-opacity="0"/><stop offset=".35" stop-color="#C2397F" stop-opacity=".75"/><stop offset=".5" stop-color="#D99A3E"/><stop offset=".65" stop-color="#C2397F" stop-opacity=".75"/><stop offset="1" stop-color="#C2397F" stop-opacity="0"/></linearGradient></defs>
+<path d="M40 14 H400 M500 14 H860" stroke="url(#l)" stroke-width="1.4"/>
+<path d="M400 14 h14 l6 -6 h14 M500 14 h-14 l-6 6 h-14" fill="none" stroke="#D99A3E" stroke-width="1.4"/>
+<circle cx="434" cy="8" r="2.6" fill="#D99A3E"/><circle cx="466" cy="20" r="2.6" fill="#D99A3E"/>
+<g transform="translate(450 14) scale(0.95)"><path class="tw" d="M0 -10 L2 -2 L10 0 L2 2 L0 10 L-2 2 L-10 0 L-2 -2Z" fill="#E0A04A"/></g>
+</svg>
