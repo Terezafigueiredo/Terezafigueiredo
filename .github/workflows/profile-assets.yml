@@ -23,7 +23,9 @@ jobs:
           outputs: |
             dist/snake-light.svg?color_snake=#C2397F&color_dots=#F6E9F1,#F3C6DE,#ED66AF,#C2397F,#7A1F5C
             dist/snake-dark.svg?palette=github-dark&color_snake=#FAB65B&color_dots=#161B22,#4A0D45,#7A1F5C,#ED66AF,#FCCD95
-
+      - name: Corrigir permissões da pasta dist
+        run: sudo chown -R "$(id -u):$(id -g)" dist
+        
       - name: Cartão de atividade
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
