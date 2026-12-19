@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" width="600" height="250" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" role="img" aria-label="Contributions in the last year: 45">
+<rect x="1" y="1" width="598" height="248" rx="16" fill="#FBF5EE" stroke="#E8C9DC"/>
+<text x="40" y="66" font-size="36" font-weight="700" fill="#A8691E">45</text>
+<text x="40" y="90" font-size="14" fill="#7A4C6E">Contributions in the last year</text>
+<text x="320" y="66" font-size="36" font-weight="700" fill="#A8691E">14</text>
+<text x="320" y="90" font-size="14" fill="#7A4C6E">Public repositories</text>
+<text x="40" y="134" font-size="13" fill="#7A4C6E">Code distribution by language (excluding notebooks)</text>
+<clipPath id="b"><rect x="40" y="150" width="520" height="10" rx="5"/></clipPath>
+<rect x="40" y="150" width="520" height="10" rx="5" fill="#F1DDE8"/>
+<g clip-path="url(#b)"><rect x="40.0" y="150" width="115.9" height="10" fill="#FAB65B"/><rect x="155.9" y="150" width="115.6" height="10" fill="#ED66AF"/><rect x="271.4" y="150" width="109.9" height="10" fill="#C38BE8"/><rect x="381.3" y="150" width="85.1" height="10" fill="#FCCD95"/><rect x="466.4" y="150" width="64.7" height="10" fill="#B8327A"/><rect x="531.1" y="150" width="22.0" height="10" fill="#E9A5D0"/><rect x="553.1" y="150" width="6.9" height="10" fill="#9D6BD6"/></g>
+<circle cx="45" cy="185" r="5" fill="#FAB65B"/><text x="56" y="190" font-size="13" fill="#300427">TypeScript <tspan fill="#7A4C6E">22%</tspan></text><circle cx="180" cy="185" r="5" fill="#ED66AF"/><text x="191" y="190" font-size="13" fill="#300427">Python <tspan fill="#7A4C6E">22%</tspan></text><circle cx="315" cy="185" r="5" fill="#C38BE8"/><text x="326" y="190" font-size="13" fill="#300427">CSS <tspan fill="#7A4C6E">21%</tspan></text><circle cx="450" cy="185" r="5" fill="#FCCD95"/><text x="461" y="190" font-size="13" fill="#300427">JavaScript <tspan fill="#7A4C6E">16%</tspan></text><circle cx="45" cy="211" r="5" fill="#B8327A"/><text x="56" y="216" font-size="13" fill="#300427">PL/pgSQL <tspan fill="#7A4C6E">12%</tspan></text><circle cx="180" cy="211" r="5" fill="#E9A5D0"/><text x="191" y="216" font-size="13" fill="#300427">HTML <tspan fill="#7A4C6E">4%</tspan></text><circle cx="315" cy="211" r="5" fill="#9D6BD6"/><text x="326" y="216" font-size="13" fill="#300427">PHP <tspan fill="#7A4C6E">1%</tspan></text>
+</svg>
