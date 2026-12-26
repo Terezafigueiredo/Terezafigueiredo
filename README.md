@@ -43,6 +43,12 @@ Tenho espanhol fluente e inglês intermediário.
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/Terezafigueiredo/pauta-radar-360"><img src="assets/projetos/pauta-radar-360.svg" width="100%" alt="PAUTA RADAR 360"></a>
+<p align="center"><a href="https://github.com/Terezafigueiredo/pauta-radar-360"><img src="assets/botao-codigo.svg" height="30" alt="Código: PAUTA RADAR 360"></a></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="assets/projetos/coprel.svg" width="100%" alt="COPREL Bot">
 <p align="center"><sub>Código institucional, não público.</sub></p>

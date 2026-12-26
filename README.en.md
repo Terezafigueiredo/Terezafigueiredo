@@ -43,6 +43,12 @@ I speak Portuguese (native), Spanish (fluent) and English (intermediate).
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/Terezafigueiredo/pauta-radar-360"><img src="assets/projetos/pauta-radar-360-en.svg" width="100%" alt="PAUTA RADAR 360"></a>
+<p align="center"><a href="https://github.com/Terezafigueiredo/pauta-radar-360"><img src="assets/botao-code.svg" height="30" alt="Code: PAUTA RADAR 360"></a></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="assets/projetos/coprel-en.svg" width="100%" alt="COPREL Bot">
 <p align="center"><sub>Institutional code, not public.</sub></p>
